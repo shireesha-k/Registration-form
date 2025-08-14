@@ -1,6 +1,6 @@
 "use client"
 
-import Image from "next/image"
+
 import { QRCodeSVG } from "qrcode.react"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 
@@ -27,13 +27,13 @@ export default function SocialLinks() {
               rel="noopener noreferrer"
               className="flex flex-col items-center space-y-1 p-1 rounded-lg hover:bg-green-50 transition-colors group"
             >
-              <div className="w-8 h-8 bg-green-500 rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
-                <Image
+              <div className="w-10 h-10 bg-green-500 rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
+                <img
                   src="/whatsapp.png"
                   alt="WhatsApp"
-                  width={16}
-                  height={16}
-                  className="filter brightness-0 invert"
+                  width={20}
+                  height={20}
+                  className="w-5 h-5"
                 />
               </div>
               <span className="text-xs font-medium text-gray-700">WhatsApp</span>
@@ -45,13 +45,13 @@ export default function SocialLinks() {
               rel="noopener noreferrer"
               className="flex flex-col items-center space-y-1 p-1 rounded-lg hover:bg-pink-50 transition-colors group"
             >
-              <div className="w-8 h-8 bg-gradient-to-br from-purple-500 to-pink-500 rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
-                <Image
+              <div className="w-10 h-10 bg-gradient-to-br from-purple-500 to-pink-500 rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
+                <img
                   src="/instagram.png"
                   alt="Instagram"
-                  width={16}
-                  height={16}
-                  className="filter brightness-0 invert"
+                  width={20}
+                  height={20}
+                  className="w-5 h-5"
                 />
               </div>
               <span className="text-xs font-medium text-gray-700">Instagram</span>
@@ -63,13 +63,13 @@ export default function SocialLinks() {
               rel="noopener noreferrer"
               className="flex flex-col items-center space-y-1 p-1 rounded-lg hover:bg-blue-50 transition-colors group"
             >
-              <div className="w-8 h-8 bg-blue-600 rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
-                <Image
+              <div className="w-10 h-10 bg-blue-600 rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
+                <img
                   src="/linkedin.png"
                   alt="LinkedIn"
-                  width={16}
-                  height={16}
-                  className="filter brightness-0 invert"
+                  width={20}
+                  height={20}
+                  className="w-5 h-5"
                 />
               </div>
               <span className="text-xs font-medium text-gray-700">LinkedIn</span>
